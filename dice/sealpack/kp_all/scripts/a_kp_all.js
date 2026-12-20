@@ -3,7 +3,7 @@
 // @author       3987681449
 // @version      1.0.0
 // @description  (.kp)有问题可进群2150284119联系
-// @timestamp    1795792306
+// @timestamp    1797788404
 // 2025-05-11 16:49:17
 // @license      Apache-2
 // @homepageURL  https://jihulab.com/luj13014/alll
@@ -369,6 +369,7 @@ const groupMap = {
     "星海迷城": {groupNumber:"719566794"},
     "星钥次元": {groupNumber:"600408617"},
     "星陨": {groupNumber:"721754031"},
+    "春秋·缉妖": {groupNumber:"1079232693*下载"},
     "春花秋月": {groupNumber:"813932679"},
     "是白纸吗": {groupNumber:"725116701"},
     "显微镜": {groupNumber:"970125146"},
