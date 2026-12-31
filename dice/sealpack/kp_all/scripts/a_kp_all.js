@@ -3,7 +3,7 @@
 // @author       3987681449
 // @version      1.0.0
 // @description  (.kp)有问题可进群2150284119联系
-// @timestamp    1797788404
+// @timestamp    1798732578
 // 2025-05-11 16:49:17
 // @license      Apache-2
 // @homepageURL  https://jihulab.com/luj13014/alll
@@ -409,6 +409,7 @@ const groupMap = {
     "染色空白卡": {groupNumber:"657347350"},
     "查理九世": {groupNumber:"439899070"},
     "树不子英雄传": {groupNumber:"960918320",aliases:["RWBY"]},
+    "根本没有这样的大学宿舍": {groupNumber:"174919870*下载"},
     "格罗安萨": {groupNumber:"678247843"},
     "梦里百花深处": {groupNumber:"490454774",aliases:["梦花深"]},
     "棉花不谢": {groupNumber:"1038645659"},
@@ -507,6 +508,7 @@ const groupMap = {
     "神谕引擎": {groupNumber:"883017168",aliases:["寄生之血"]},
     "祭日颂": {groupNumber:"717598559"},
     "祸不单行": {groupNumber:"1006307638"},
+    "离相寂灭分": {groupNumber:"1093159868*下载"},
     "秋永录": {groupNumber:"922420972\n712714985",aliases:["qyl"]},
     "秋鬼": {groupNumber:"1095696359*下载"},
     "空箱间": {groupNumber:"858801418*下载\n1044331385*KP"},
@@ -559,6 +561,7 @@ const groupMap = {
     "蒙娜丽莎杀死格尔尼卡": {groupNumber:"580704423"},
     "蓬莱有龙": {groupNumber:"1101230234"},
     "蕾忍宗": {groupNumber:"1037073273"},
+    "藕丝长": {groupNumber:"1095696359*下载",aliases:["十二长生", "坎卦", "秋鬼", "大雨时行", "囍囍我们穿越了囍囍", "复卦"]},
     "虚白馆·无人生还": {groupNumber:"1085269036"},
     "虚诞的毁灭": {groupNumber:"1046244155"},
     "蛙徒的祭典": {groupNumber:"655890716",aliases:["蛙祭", "挖机"]},
