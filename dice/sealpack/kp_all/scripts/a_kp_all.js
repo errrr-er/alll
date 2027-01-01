@@ -3,7 +3,7 @@
 // @author       3987681449
 // @version      1.0.0
 // @description  (.kp)有问题可进群2150284119联系
-// @timestamp    1798732578
+// @timestamp    1798814803
 // 2025-05-11 16:49:17
 // @license      Apache-2
 // @homepageURL  https://jihulab.com/luj13014/alll
@@ -140,6 +140,7 @@ const groupMap = {
     "众妙之门": {groupNumber:"3109958989*下载\n785654926*KP\n651350563*KP",aliases:["zmzm"]},
     "伪装者": {groupNumber:"965809145"},
     "似人非人": {groupNumber:"869916259"},
+    "何诉苍昊": {groupNumber:"603022757*下载"},
     "你是谁？请支持百日○纪！": {groupNumber:"1057449882"},
     "你的鱼缸里也会倒映出我的脸吧": {groupNumber:"1101358217*下载"},
     "你这什么跑团，你这coj害人不浅啊": {groupNumber:"745155380*下载"},
@@ -597,6 +598,7 @@ const groupMap = {
     "边狱巴士同人规则": {groupNumber:"765965290"},
     "还来不见仙": {groupNumber:"590220813*反馈\n984420519*KP"},
     "这一次歌亚请留住TA": {groupNumber:"1098346051*下载\n150936787*有作者\n931981887*无作者",aliases:["歌亚"]},
+    "这里是苹果园": {groupNumber:"1138343858*下载"},
     "远方呢喃": {groupNumber:"761735153"},
     "远星者": {groupNumber:"820393813"},
     "连海密录": {groupNumber:"926024691"},
@@ -642,6 +644,7 @@ const groupMap = {
     "非出版短模组": {groupNumber:"1032540988"},
     "非正经修仙": {groupNumber:"645560269"},
     "面包骑士物语": {groupNumber:"951729026"},
+    "香榭丽街27号": {groupNumber:"947763548*下载\n190897242*下载\n190346074*下载"},
     "香槟call可以开发票吗": {groupNumber:"1103396117*下载\n964670473*交流"},
     "高塔之死": {groupNumber:"623768354*战役集",aliases:["告密者"]},
     "高武": {groupNumber:"877823625"},
