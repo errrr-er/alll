@@ -46,5 +46,5 @@ default = "https://gh-proxy.org/https://raw.githubusercontent.com/errrr-er/alll/
 type = "string"
 title = "更新时间"
 description = "当前版本时间戳"
-default = "1798732578"
+default = "1798814803"
 # timestamp
